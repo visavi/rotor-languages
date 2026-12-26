@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'empty_categories'         => 'Nie ma jeszcze żadnych kategorii!',
+    'empty_stickers'           => 'Nie znaleziono naklejek!',
+    'total_stickers'           => 'Liczba naklejek',
+    'upload'                   => 'Prześlij',
+    'confirm_delete_category'  => 'Czy na pewno chcesz usunąć tę kategorię?',
+    'confirm_delete_sticker'   => 'Czy na pewno chcesz usunąć tę naklejkę?',
+    'create_sticker'           => 'Dodawanie naklejki',
+    'category'                 => 'Kategoria',
+    'sticker_code'             => 'Kod naklejki',
+    'valid_sticker_code'       => 'Dozwolone są litery, cyfry, podkreślenie i łącznik!',
+    'edit_category'            => 'Edycja kategorii',
+    'edit_sticker'             => 'Edycja naklejki',
+    'category_not_exist'       => 'Ta kategoria nie istnieje!',
+    'sticker_not_exist'        => 'Ta naklejka nie istnieje!',
+    'category_success_created' => 'Nowa kategoria została utworzona!',
+    'category_success_changed' => 'Kategoria została zmieniona!',
+    'category_has_stickers'    => 'Ta kategoria zawiera naklejki!',
+    'category_success_deleted' => 'Kategoria została usunięta!',
+    'sticker_length'           => 'Kod naklejki jest za długi lub za krótki!',
+    'sticker_exists'           => 'Naklejka o tym kodzie już istnieje!',
+    'sticker_success_created'  => 'Naklejka została przesłana!',
+    'sticker_success_changed'  => 'Naklejka została zmieniona!',
+    'sticker_success_deleted'  => 'Naklejka została usunięta!',
+];

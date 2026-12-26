@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'empty_categories'         => 'Es gibt noch keine Kategorien!',
+    'empty_stickers'           => 'Keine Sticker gefunden!',
+    'total_stickers'           => 'Sticker insgesamt',
+    'upload'                   => 'Hochladen',
+    'confirm_delete_category'  => 'Möchtest du diese Kategorie wirklich löschen?',
+    'confirm_delete_sticker'   => 'Möchtest du diesen Sticker wirklich löschen?',
+    'create_sticker'           => 'Sticker hinzufügen',
+    'category'                 => 'Kategorie',
+    'sticker_code'             => 'Sticker-Code',
+    'valid_sticker_code'       => 'Erlaubt sind Buchstaben, Ziffern, Unterstrich und Bindestrich!',
+    'edit_category'            => 'Kategorie bearbeiten',
+    'edit_sticker'             => 'Sticker bearbeiten',
+    'category_not_exist'       => 'Diese Kategorie existiert nicht!',
+    'sticker_not_exist'        => 'Dieser Sticker existiert nicht!',
+    'category_success_created' => 'Die neue Kategorie wurde erstellt!',
+    'category_success_changed' => 'Die Kategorie wurde geändert!',
+    'category_has_stickers'    => 'Diese Kategorie enthält noch Sticker!',
+    'category_success_deleted' => 'Die Kategorie wurde gelöscht!',
+    'sticker_length'           => 'Der Sticker-Code ist zu lang oder zu kurz!',
+    'sticker_exists'           => 'Ein Sticker mit diesem Code ist bereits vorhanden!',
+    'sticker_success_created'  => 'Der Sticker wurde hochgeladen!',
+    'sticker_success_changed'  => 'Der Sticker wurde geändert!',
+    'sticker_success_deleted'  => 'Der Sticker wurde gelöscht!',
+];

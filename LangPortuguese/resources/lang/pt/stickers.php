@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'empty_categories'         => 'Ainda não há categorias!',
+    'empty_stickers'           => 'Nenhuma figurinha encontrada!',
+    'total_stickers'           => 'Total de figurinhas',
+    'upload'                   => 'Enviar',
+    'confirm_delete_category'  => 'Deseja mesmo excluir esta categoria?',
+    'confirm_delete_sticker'   => 'Deseja mesmo excluir esta figurinha?',
+    'create_sticker'           => 'Adicionar figurinha',
+    'category'                 => 'Categoria',
+    'sticker_code'             => 'Código da figurinha',
+    'valid_sticker_code'       => 'São permitidos letras, números, sublinhado e hífen!',
+    'edit_category'            => 'Editar categoria',
+    'edit_sticker'             => 'Editar figurinha',
+    'category_not_exist'       => 'Esta categoria não existe!',
+    'sticker_not_exist'        => 'Esta figurinha não existe!',
+    'category_success_created' => 'A nova categoria foi criada!',
+    'category_success_changed' => 'A categoria foi alterada!',
+    'category_has_stickers'    => 'Esta categoria contém figurinhas!',
+    'category_success_deleted' => 'A categoria foi excluída!',
+    'sticker_length'           => 'O código da figurinha é longo ou curto demais!',
+    'sticker_exists'           => 'Já existe uma figurinha com este código!',
+    'sticker_success_created'  => 'A figurinha foi enviada!',
+    'sticker_success_changed'  => 'A figurinha foi alterada!',
+    'sticker_success_deleted'  => 'A figurinha foi excluída!',
+];

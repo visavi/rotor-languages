@@ -122,6 +122,7 @@ return [
         'confirm_delete_files'         => 'Удалеть файлы модуля с диска? Это дейстее ниабратимо!',
         'module_files_deleted'         => 'Файлы модуля удалены с диска!',
         'marketplace'                  => 'Каталог',
+        'languages'                    => 'Йезыки',
         'upload'                       => 'Загрузеть',
         'download'                     => 'Скачать',
         'upload_from_file'             => 'Устанаветь из ZIP-файла',

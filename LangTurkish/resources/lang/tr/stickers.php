@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'empty_categories'         => 'Henüz kategori oluşturulmadı!',
+    'empty_stickers'           => 'Çıkartma bulunamadı!',
+    'total_stickers'           => 'Toplam çıkartma',
+    'upload'                   => 'Yükle',
+    'confirm_delete_category'  => 'Bu kategoriyi silmek istediğinizden emin misiniz?',
+    'confirm_delete_sticker'   => 'Bu çıkartmayı silmek istediğinizden emin misiniz?',
+    'create_sticker'           => 'Çıkartma ekle',
+    'category'                 => 'Kategori',
+    'sticker_code'             => 'Çıkartma kodu',
+    'valid_sticker_code'       => 'Harf, rakam, alt çizgi ve kısa çizgi kullanılabilir!',
+    'edit_category'            => 'Kategoriyi düzenle',
+    'edit_sticker'             => 'Çıkartmayı düzenle',
+    'category_not_exist'       => 'Böyle bir kategori yok!',
+    'sticker_not_exist'        => 'Böyle bir çıkartma yok!',
+    'category_success_created' => 'Yeni kategori oluşturuldu!',
+    'category_success_changed' => 'Kategori değiştirildi!',
+    'category_has_stickers'    => 'Bu kategoride çıkartmalar var!',
+    'category_success_deleted' => 'Kategori silindi!',
+    'sticker_length'           => 'Çıkartma kodu çok uzun veya çok kısa!',
+    'sticker_exists'           => 'Bu koda sahip bir çıkartma zaten var!',
+    'sticker_success_created'  => 'Çıkartma yüklendi!',
+    'sticker_success_changed'  => 'Çıkartma değiştirildi!',
+    'sticker_success_deleted'  => 'Çıkartma silindi!',
+];

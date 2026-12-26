@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'empty_categories'         => 'Non ci sono ancora categorie!',
+    'empty_stickers'           => 'Nessuno sticker trovato!',
+    'total_stickers'           => 'Totale sticker',
+    'upload'                   => 'Carica',
+    'confirm_delete_category'  => 'Vuoi davvero eliminare questa categoria?',
+    'confirm_delete_sticker'   => 'Vuoi davvero eliminare questo sticker?',
+    'create_sticker'           => 'Aggiungi sticker',
+    'category'                 => 'Categoria',
+    'sticker_code'             => 'Codice dello sticker',
+    'valid_sticker_code'       => 'Sono ammessi lettere, numeri, trattino basso e trattino!',
+    'edit_category'            => 'Modifica categoria',
+    'edit_sticker'             => 'Modifica sticker',
+    'category_not_exist'       => 'Questa categoria non esiste!',
+    'sticker_not_exist'        => 'Questo sticker non esiste!',
+    'category_success_created' => 'La nuova categoria è stata creata!',
+    'category_success_changed' => 'La categoria è stata modificata!',
+    'category_has_stickers'    => 'Questa categoria contiene degli sticker!',
+    'category_success_deleted' => 'La categoria è stata eliminata!',
+    'sticker_length'           => 'Il codice dello sticker è troppo lungo o troppo corto!',
+    'sticker_exists'           => 'Esiste già uno sticker con questo codice!',
+    'sticker_success_created'  => 'Lo sticker è stato caricato!',
+    'sticker_success_changed'  => 'Lo sticker è stato modificato!',
+    'sticker_success_deleted'  => 'Lo sticker è stato eliminato!',
+];
