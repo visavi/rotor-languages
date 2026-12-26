@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'empty_categories'         => 'Катэгорыі яшчэ не створаны!',
+    'empty_stickers'           => 'Стыкеры не знойдзены!',
+    'total_stickers'           => 'Усяго стыкераў',
+    'upload'                   => 'Загрузіць',
+    'confirm_delete_category'  => 'Вы ўпэўнены, што хочаце выдаліць гэтую катэгорыю?',
+    'confirm_delete_sticker'   => 'Вы ўпэўнены, што хочаце выдаліць гэты стыкер?',
+    'create_sticker'           => 'Даданне стыкера',
+    'category'                 => 'Катэгорыя',
+    'sticker_code'             => 'Код стыкера',
+    'valid_sticker_code'       => 'Дазволены літары, лічбы, падкрэсліванне і злучок!',
+    'edit_category'            => 'Рэдагаванне катэгорыі',
+    'edit_sticker'             => 'Рэдагаванне стыкера',
+    'category_not_exist'       => 'Такой катэгорыі не існуе!',
+    'sticker_not_exist'        => 'Такога стыкера не існуе!',
+    'category_success_created' => 'Новая катэгорыя паспяхова створана!',
+    'category_success_changed' => 'Катэгорыя паспяхова зменена!',
+    'category_has_stickers'    => 'У гэтай катэгорыі ёсць стыкеры!',
+    'category_success_deleted' => 'Катэгорыя паспяхова выдалена!',
+    'sticker_length'           => 'Занадта доўгі або кароткі код стыкера!',
+    'sticker_exists'           => 'Стыкер з такім кодам ужо ёсць у спісе!',
+    'sticker_success_created'  => 'Стыкер паспяхова загружаны!',
+    'sticker_success_changed'  => 'Стыкер паспяхова зменены!',
+    'sticker_success_deleted'  => 'Стыкер паспяхова выдалены!',
+];

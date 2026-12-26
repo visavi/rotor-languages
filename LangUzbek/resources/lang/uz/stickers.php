@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'empty_categories'         => 'Turkumlar hali yaratilmagan!',
+    'empty_stickers'           => 'Stikerlar topilmadi!',
+    'total_stickers'           => 'Jami stikerlar',
+    'upload'                   => 'Yuklash',
+    'confirm_delete_category'  => 'Bu turkumni oʻchirishga ishonchingiz komilmi?',
+    'confirm_delete_sticker'   => 'Bu stikerni oʻchirishga ishonchingiz komilmi?',
+    'create_sticker'           => 'Stiker qoʻshish',
+    'category'                 => 'Turkum',
+    'sticker_code'             => 'Stiker kodi',
+    'valid_sticker_code'       => 'Harflar, raqamlar, pastki chiziq va defisga ruxsat beriladi!',
+    'edit_category'            => 'Turkumni tahrirlash',
+    'edit_sticker'             => 'Stikerni tahrirlash',
+    'category_not_exist'       => 'Bunday turkum mavjud emas!',
+    'sticker_not_exist'        => 'Bunday stiker mavjud emas!',
+    'category_success_created' => 'Yangi turkum yaratildi!',
+    'category_success_changed' => 'Turkum oʻzgartirildi!',
+    'category_has_stickers'    => 'Bu turkumda stikerlar bor!',
+    'category_success_deleted' => 'Turkum oʻchirildi!',
+    'sticker_length'           => 'Stiker kodi juda uzun yoki juda qisqa!',
+    'sticker_exists'           => 'Bunday kodli stiker roʻyxatda allaqachon bor!',
+    'sticker_success_created'  => 'Stiker yuklandi!',
+    'sticker_success_changed'  => 'Stiker oʻzgartirildi!',
+    'sticker_success_deleted'  => 'Stiker oʻchirildi!',
+];

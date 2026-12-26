@@ -3,7 +3,7 @@
 return [
     'name'        => 'Español (Испанский язык)',
     'description' => 'Испанский перевод интерфейса движка',
-    'version'     => '1.0.0',
+    'version'     => '1.1.0',
     'requires'    => '14.9.0',
     'author'      => 'Vantuz',
     'email'       => 'admin@visavi.net',

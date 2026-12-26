@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'empty_categories'         => 'Chưa có danh mục nào!',
+    'empty_stickers'           => 'Không tìm thấy nhãn dán!',
+    'total_stickers'           => 'Tổng số nhãn dán',
+    'upload'                   => 'Tải lên',
+    'confirm_delete_category'  => 'Bạn có chắc muốn xóa danh mục này không?',
+    'confirm_delete_sticker'   => 'Bạn có chắc muốn xóa nhãn dán này không?',
+    'create_sticker'           => 'Thêm nhãn dán',
+    'category'                 => 'Danh mục',
+    'sticker_code'             => 'Mã nhãn dán',
+    'valid_sticker_code'       => 'Chỉ cho phép chữ cái, chữ số, dấu gạch dưới và gạch nối!',
+    'edit_category'            => 'Sửa danh mục',
+    'edit_sticker'             => 'Sửa nhãn dán',
+    'category_not_exist'       => 'Danh mục này không tồn tại!',
+    'sticker_not_exist'        => 'Nhãn dán này không tồn tại!',
+    'category_success_created' => 'Đã tạo danh mục mới!',
+    'category_success_changed' => 'Đã sửa danh mục!',
+    'category_has_stickers'    => 'Danh mục này có nhãn dán!',
+    'category_success_deleted' => 'Đã xóa danh mục!',
+    'sticker_length'           => 'Mã nhãn dán quá dài hoặc quá ngắn!',
+    'sticker_exists'           => 'Nhãn dán với mã này đã có trong danh sách!',
+    'sticker_success_created'  => 'Đã tải nhãn dán lên!',
+    'sticker_success_changed'  => 'Đã sửa nhãn dán!',
+    'sticker_success_deleted'  => 'Đã xóa nhãn dán!',
+];

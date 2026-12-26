@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'empty_categories'         => 'Санаттар әлі жасалмаған!',
+    'empty_stickers'           => 'Стикерлер табылмады!',
+    'total_stickers'           => 'Барлық стикерлер',
+    'upload'                   => 'Жүктеу',
+    'confirm_delete_category'  => 'Бұл санатты жойғыңыз келетініне сенімдісіз бе?',
+    'confirm_delete_sticker'   => 'Бұл стикерді жойғыңыз келетініне сенімдісіз бе?',
+    'create_sticker'           => 'Стикер қосу',
+    'category'                 => 'Санат',
+    'sticker_code'             => 'Стикер коды',
+    'valid_sticker_code'       => 'Әріптер, цифрлар, астын сызу және дефис рұқсат етіледі!',
+    'edit_category'            => 'Санатты өңдеу',
+    'edit_sticker'             => 'Стикерді өңдеу',
+    'category_not_exist'       => 'Мұндай санат жоқ!',
+    'sticker_not_exist'        => 'Мұндай стикер жоқ!',
+    'category_success_created' => 'Жаңа санат сәтті жасалды!',
+    'category_success_changed' => 'Санат сәтті өзгертілді!',
+    'category_has_stickers'    => 'Бұл санатта стикерлер бар!',
+    'category_success_deleted' => 'Санат сәтті жойылды!',
+    'sticker_length'           => 'Стикер коды тым ұзын немесе тым қысқа!',
+    'sticker_exists'           => 'Мұндай коды бар стикер тізімде бар!',
+    'sticker_success_created'  => 'Стикер сәтті жүктелді!',
+    'sticker_success_changed'  => 'Стикер сәтті өзгертілді!',
+    'sticker_success_deleted'  => 'Стикер сәтті жойылды!',
+];

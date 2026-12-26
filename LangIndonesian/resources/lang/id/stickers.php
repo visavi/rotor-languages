@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'empty_categories'         => 'Belum ada kategori!',
+    'empty_stickers'           => 'Stiker tidak ditemukan!',
+    'total_stickers'           => 'Total stiker',
+    'upload'                   => 'Unggah',
+    'confirm_delete_category'  => 'Yakin ingin menghapus kategori ini?',
+    'confirm_delete_sticker'   => 'Yakin ingin menghapus stiker ini?',
+    'create_sticker'           => 'Tambah stiker',
+    'category'                 => 'Kategori',
+    'sticker_code'             => 'Kode stiker',
+    'valid_sticker_code'       => 'Hanya huruf, angka, garis bawah, dan tanda hubung!',
+    'edit_category'            => 'Edit kategori',
+    'edit_sticker'             => 'Edit stiker',
+    'category_not_exist'       => 'Kategori ini tidak ada!',
+    'sticker_not_exist'        => 'Stiker ini tidak ada!',
+    'category_success_created' => 'Kategori baru berhasil dibuat!',
+    'category_success_changed' => 'Kategori berhasil diubah!',
+    'category_has_stickers'    => 'Kategori ini berisi stiker!',
+    'category_success_deleted' => 'Kategori berhasil dihapus!',
+    'sticker_length'           => 'Kode stiker terlalu panjang atau terlalu pendek!',
+    'sticker_exists'           => 'Stiker dengan kode ini sudah ada di daftar!',
+    'sticker_success_created'  => 'Stiker berhasil diunggah!',
+    'sticker_success_changed'  => 'Stiker berhasil diubah!',
+    'sticker_success_deleted'  => 'Stiker berhasil dihapus!',
+];
