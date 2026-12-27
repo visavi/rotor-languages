@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'empty_categories'         => 'لم تُنشأ أي فئات بعد!',
+    'empty_stickers'           => 'لم يتم العثور على ملصقات!',
+    'total_stickers'           => 'إجمالي الملصقات',
+    'upload'                   => 'رفع',
+    'confirm_delete_category'  => 'هل أنت متأكد من رغبتك في حذف هذه الفئة؟',
+    'confirm_delete_sticker'   => 'هل أنت متأكد من رغبتك في حذف هذا الملصق؟',
+    'create_sticker'           => 'إضافة ملصق',
+    'category'                 => 'الفئة',
+    'sticker_code'             => 'رمز الملصق',
+    'valid_sticker_code'       => 'يُسمح بالحروف والأرقام والشرطة السفلية والشرطة!',
+    'edit_category'            => 'تعديل الفئة',
+    'edit_sticker'             => 'تعديل الملصق',
+    'category_not_exist'       => 'هذه الفئة غير موجودة!',
+    'sticker_not_exist'        => 'هذا الملصق غير موجود!',
+    'category_success_created' => 'تم إنشاء الفئة الجديدة بنجاح!',
+    'category_success_changed' => 'تم تعديل الفئة بنجاح!',
+    'category_has_stickers'    => 'تحتوي هذه الفئة على ملصقات!',
+    'category_success_deleted' => 'تم حذف الفئة بنجاح!',
+    'sticker_length'           => 'رمز الملصق طويل جدًا أو قصير جدًا!',
+    'sticker_exists'           => 'يوجد ملصق بهذا الرمز في القائمة بالفعل!',
+    'sticker_success_created'  => 'تم رفع الملصق بنجاح!',
+    'sticker_success_changed'  => 'تم تعديل الملصق بنجاح!',
+    'sticker_success_deleted'  => 'تم حذف الملصق بنجاح!',
+];
