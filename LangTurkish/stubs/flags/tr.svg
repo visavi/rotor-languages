@@ -1,1 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800"><path fill="#E30A17" d="M0 0h1200v800H0z"/><circle cx="400" cy="400" r="200" fill="#FFF"/><circle cx="450" cy="400" r="160" fill="#E30A17"/><path fill="#FFF" d="M483.0 400.0L552.1 377.5L552.1 304.9L594.8 363.7L663.9 341.2L621.2 400.0L663.9 458.8L594.8 436.3L552.1 495.1L552.1 422.5z"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" id="flag-icons-tr" viewBox="0 0 640 480">
+  <path fill="#e30a17" d="M0 0h640v480H0z"/>
+  <circle cx="240" cy="240" r="120" fill="#fff"/>
+  <circle cx="270" cy="240" r="96" fill="#e30a17"/>
+  <path fill="#fff" d="m334 240 108.5-35.3-67 92.4V182.9l67 92.4z"/>
+</svg>
