@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'empty_categories'         => 'Kateqoriyalar hələ yaradılmayıb!',
+    'empty_stickers'           => 'Stiker tapılmadı!',
+    'total_stickers'           => 'Cəmi stiker',
+    'upload'                   => 'Yüklə',
+    'confirm_delete_category'  => 'Bu kateqoriyanı silmək istədiyinizə əminsiniz?',
+    'confirm_delete_sticker'   => 'Bu stikeri silmək istədiyinizə əminsiniz?',
+    'create_sticker'           => 'Stikerin əlavə edilməsi',
+    'category'                 => 'Kateqoriya',
+    'sticker_code'             => 'Stikerin kodu',
+    'valid_sticker_code'       => 'Hərflər, rəqəmlər, alt xətt və defisə icazə verilir!',
+    'edit_category'            => 'Kateqoriyanın redaktəsi',
+    'edit_sticker'             => 'Stikerin redaktəsi',
+    'category_not_exist'       => 'Belə kateqoriya mövcud deyil!',
+    'sticker_not_exist'        => 'Belə stiker mövcud deyil!',
+    'category_success_created' => 'Yeni kateqoriya uğurla yaradıldı!',
+    'category_success_changed' => 'Kateqoriya uğurla dəyişdirildi!',
+    'category_has_stickers'    => 'Bu kateqoriyada stikerlər var!',
+    'category_success_deleted' => 'Kateqoriya uğurla silindi!',
+    'sticker_length'           => 'Stikerin kodu çox uzun və ya çox qısadır!',
+    'sticker_exists'           => 'Bu kodlu stiker artıq siyahıda var!',
+    'sticker_success_created'  => 'Stiker uğurla yükləndi!',
+    'sticker_success_changed'  => 'Stiker uğurla dəyişdirildi!',
+    'sticker_success_deleted'  => 'Stiker uğurla silindi!',
+];

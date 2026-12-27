@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'empty_categories'         => '尚未创建分类！',
+    'empty_stickers'           => '未找到贴纸！',
+    'total_stickers'           => '贴纸总数',
+    'upload'                   => '上传',
+    'confirm_delete_category'  => '确定要删除此分类吗？',
+    'confirm_delete_sticker'   => '确定要删除此贴纸吗？',
+    'create_sticker'           => '添加贴纸',
+    'category'                 => '分类',
+    'sticker_code'             => '贴纸代码',
+    'valid_sticker_code'       => '允许使用字母、数字、下划线和连字符！',
+    'edit_category'            => '编辑分类',
+    'edit_sticker'             => '编辑贴纸',
+    'category_not_exist'       => '该分类不存在！',
+    'sticker_not_exist'        => '该贴纸不存在！',
+    'category_success_created' => '新分类已成功创建！',
+    'category_success_changed' => '分类已成功修改！',
+    'category_has_stickers'    => '该分类中有贴纸！',
+    'category_success_deleted' => '分类已成功删除！',
+    'sticker_length'           => '贴纸代码过长或过短！',
+    'sticker_exists'           => '该代码的贴纸已在列表中！',
+    'sticker_success_created'  => '贴纸上传成功！',
+    'sticker_success_changed'  => '贴纸已成功修改！',
+    'sticker_success_deleted'  => '贴纸已成功删除！',
+];

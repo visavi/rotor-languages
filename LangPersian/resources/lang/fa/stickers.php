@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'empty_categories'         => 'هنوز دسته‌ای ایجاد نشده است!',
+    'empty_stickers'           => 'استیکری پیدا نشد!',
+    'total_stickers'           => 'تعداد کل استیکرها',
+    'upload'                   => 'بارگذاری',
+    'confirm_delete_category'  => 'آیا مطمئن هستید که می‌خواهید این دسته را حذف کنید؟',
+    'confirm_delete_sticker'   => 'آیا مطمئن هستید که می‌خواهید این استیکر را حذف کنید؟',
+    'create_sticker'           => 'افزودن استیکر',
+    'category'                 => 'دسته',
+    'sticker_code'             => 'کد استیکر',
+    'valid_sticker_code'       => 'حروف، اعداد، زیرخط و خط تیره مجاز است!',
+    'edit_category'            => 'ویرایش دسته',
+    'edit_sticker'             => 'ویرایش استیکر',
+    'category_not_exist'       => 'این دسته وجود ندارد!',
+    'sticker_not_exist'        => 'این استیکر وجود ندارد!',
+    'category_success_created' => 'دسته جدید با موفقیت ایجاد شد!',
+    'category_success_changed' => 'دسته با موفقیت ویرایش شد!',
+    'category_has_stickers'    => 'در این دسته استیکر وجود دارد!',
+    'category_success_deleted' => 'دسته با موفقیت حذف شد!',
+    'sticker_length'           => 'کد استیکر خیلی بلند یا خیلی کوتاه است!',
+    'sticker_exists'           => 'استیکری با این کد از قبل در فهرست وجود دارد!',
+    'sticker_success_created'  => 'استیکر با موفقیت بارگذاری شد!',
+    'sticker_success_changed'  => 'استیکر با موفقیت ویرایش شد!',
+    'sticker_success_deleted'  => 'استیکر با موفقیت حذف شد!',
+];

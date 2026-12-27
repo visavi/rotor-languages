@@ -1,0 +1,27 @@
+<?php
+
+return [
+    'empty_categories'         => 'Категориялар азырынча түзүлгөн жок!',
+    'empty_stickers'           => 'Стикерлер табылган жок!',
+    'total_stickers'           => 'Бардык стикерлер',
+    'upload'                   => 'Жүктөө',
+    'confirm_delete_category'  => 'Бул категорияны өчүрүүнү каалаганыңызга ишенесизби?',
+    'confirm_delete_sticker'   => 'Бул стикерди өчүрүүнү каалаганыңызга ишенесизби?',
+    'create_sticker'           => 'Стикер кошуу',
+    'category'                 => 'Категория',
+    'sticker_code'             => 'Стикердин коду',
+    'valid_sticker_code'       => 'Тамгаларга, сандарга, астынкы сызыкка жана дефиске уруксат берилет!',
+    'edit_category'            => 'Категорияны түзөтүү',
+    'edit_sticker'             => 'Стикерди түзөтүү',
+    'category_not_exist'       => 'Мындай категория жок!',
+    'sticker_not_exist'        => 'Мындай стикер жок!',
+    'category_success_created' => 'Жаңы категория ийгиликтүү түзүлдү!',
+    'category_success_changed' => 'Категория ийгиликтүү өзгөртүлдү!',
+    'category_has_stickers'    => 'Бул категорияда стикерлер бар!',
+    'category_success_deleted' => 'Категория ийгиликтүү өчүрүлдү!',
+    'sticker_length'           => 'Стикердин коду өтө узун же өтө кыска!',
+    'sticker_exists'           => 'Мындай коддуу стикер тизмеде бар!',
+    'sticker_success_created'  => 'Стикер ийгиликтүү жүктөлдү!',
+    'sticker_success_changed'  => 'Стикер ийгиликтүү өзгөртүлдү!',
+    'sticker_success_deleted'  => 'Стикер ийгиликтүү өчүрүлдү!',
+];
