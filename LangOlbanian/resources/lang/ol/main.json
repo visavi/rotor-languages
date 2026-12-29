@@ -16,7 +16,8 @@
     "buttons": {
         "ok": "OK",
         "cancel": "Атмена",
-        "load_more": "Загрузеть исчо"
+        "load_more": "Загрузеть исчо",
+        "show_full": "Паказать полнастью"
     },
     "editor": {
         "bold": "Жырный (Ctrl+B)",
@@ -74,7 +75,11 @@
         "table_col_after": "Калонка справа",
         "table_col_delete": "Удалеть калонку",
         "table_delete": "Удалеть таблецу",
-        "link_remove": "Удалеть ссылко",
-        "link_open": "Аткрыть ф новой фкладке"
-    }
+        "link_text": "Текст ссылке"
+    },
+    "confirm_action": "Ты уверен?",
+    "request_failed": "Ни удалось выпалнеть запрос!",
+    "file_upload_failed": "Ашипко загрузке файла:",
+    "request_too_large": "Файл большы, чем принимаит сервер",
+    "file_delete_failed": "Ашипко удаленея файла:"
 }

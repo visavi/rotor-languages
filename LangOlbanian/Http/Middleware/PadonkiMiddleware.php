@@ -5,13 +5,14 @@ declare(strict_types=1);
 namespace Modules\LangOlbanian\Http\Middleware;
 
 use Closure;
+use Illuminate\Http\JsonResponse;
 use Illuminate\Http\Request;
 use Modules\LangOlbanian\Classes\Padonki;
 use Symfony\Component\HttpFoundation\Response;
 
 /**
  * При включённой локали ol коверкает весь HTML-вывод страницы в «языг падонкафф»
- * (заголовки, меню, тела — всё), пропуская теги, скрипты, стили, код и поля форм.
+ * (заголовки, меню, тела, подсказки) и ответы ajax, пропуская скрипты, стили, код и поля форм.
  */
 class PadonkiMiddleware
 {
@@ -23,7 +24,16 @@ class PadonkiMiddleware
             return $response;
         }
 
-        // Только обычные HTML-ответы: не трогаем JSON, редиректы, RSS, файлы.
+        // Ответы ajax: сообщения и готовые куски разметки
+        if ($response instanceof JsonResponse) {
+            $data = $response->getData();
+
+            return $request->ajax() && is_object($data)
+                ? $response->setData(Padonki::distortJson($data))
+                : $response;
+        }
+
+        // Остальное — только обычные HTML-ответы: не трогаем редиректы, RSS, файлы.
         // У стримов getContent() === false — guard ниже их пропускает.
         $contentType = (string) $response->headers->get('Content-Type', '');
         if (! str_contains($contentType, 'text/html')) {
