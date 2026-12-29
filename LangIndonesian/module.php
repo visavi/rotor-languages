@@ -3,7 +3,7 @@
 return [
     'name'        => 'Bahasa Indonesia (Индонезийский язык)',
     'description' => 'Индонезийский перевод интерфейса движка',
-    'version'     => '1.0.0',
+    'version'     => '1.0.1',
     'requires'    => '14.9.0',
     'author'      => 'Vantuz',
     'email'       => 'admin@visavi.net',

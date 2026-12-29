@@ -3,7 +3,7 @@
 return [
     'name'        => 'Deutsch (Немецкий язык)',
     'description' => 'Немецкий перевод интерфейса движка',
-    'version'     => '1.1.0',
+    'version'     => '1.1.1',
     'requires'    => '14.9.0',
     'author'      => 'Vantuz',
     'email'       => 'admin@visavi.net',

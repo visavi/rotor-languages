@@ -3,7 +3,7 @@
 return [
     'name'        => '简体中文 (Китайский язык)',
     'description' => 'Китайский перевод интерфейса движка',
-    'version'     => '1.0.0',
+    'version'     => '1.0.1',
     'requires'    => '14.9.0',
     'author'      => 'Vantuz',
     'email'       => 'admin@visavi.net',
