@@ -66,7 +66,12 @@ return [
     'enter'           => '登录',
     'forgot_password' => '忘记密码？',
 
-    'avatar_generation' => '头像会根据您的照片自动生成',
+    'photo_choose'      => '选择照片',
+    'avatar_generation' => '选择照片后可以框选头像区域',
+    'avatar_crop'       => '请框选头像区域，照片本身会完整保存',
+    'avatar_rotate'     => '旋转',
+    'avatar_zoom_out'   => '缩小',
+    'avatar_zoom_in'    => '放大',
 
     'user_not_active'     => '注意，该账号需要确认注册！',
     'user_banned'         => '注意，该用户已被封禁！',
@@ -117,6 +122,9 @@ return [
     'notify_reply_hint'   => '有人回复您的评论时发送私信',
     'notify_mention'      => '有人提到我时通知',
     'notify_mention_hint' => '有人在文中提到您时发送私信',
+    'content'             => '内容',
+    'adult_show'          => '我已年满 18 岁，显示 18+ 内容',
+    'adult_show_hint'     => '打开带 18+ 标记的内容时不再询问年龄',
 
     'last_registered'  => '最近注册的用户',
     'registered'       => '注册时间',

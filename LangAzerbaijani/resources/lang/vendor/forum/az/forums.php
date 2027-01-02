@@ -31,6 +31,7 @@ return [
     'bookmarks'            => 'Əlfəcinlər',
     'to_bookmarks'         => 'Əlfəcinlərə əlavə et',
     'from_bookmarks'       => 'Əlfəcinlərdən çıxar',
+    'search_topic'         => 'Mövzuda axtar',
     'title_new_posts'      => 'Yeni mesajlar',
     'title_new_topics'     => 'Yeni mövzular',
     'title_rss'            => 'Forum mövzuları',

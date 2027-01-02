@@ -31,6 +31,7 @@ return [
     'bookmarks'            => 'Bookmark',
     'to_bookmarks'         => 'Tambah ke bookmark',
     'from_bookmarks'       => 'Hapus dari bookmark',
+    'search_topic'         => 'Cari dalam topik',
     'title_new_posts'      => 'Pesan baru',
     'title_new_topics'     => 'Topik baru',
     'title_rss'            => 'Topik forum',

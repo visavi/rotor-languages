@@ -31,6 +31,7 @@ return [
     'bookmarks'            => 'Dấu trang',
     'to_bookmarks'         => 'Thêm dấu trang',
     'from_bookmarks'       => 'Bỏ dấu trang',
+    'search_topic'         => 'Tìm trong chủ đề',
     'title_new_posts'      => 'Bài đăng mới',
     'title_new_topics'     => 'Chủ đề mới',
     'title_rss'            => 'Chủ đề diễn đàn',

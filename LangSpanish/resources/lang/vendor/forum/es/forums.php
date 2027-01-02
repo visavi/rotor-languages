@@ -31,6 +31,7 @@ return [
     'bookmarks'            => 'Marcadores',
     'to_bookmarks'         => 'Añadir a marcadores',
     'from_bookmarks'       => 'Quitar de marcadores',
+    'search_topic'         => 'Buscar en el tema',
     'title_new_posts'      => 'Mensajes nuevos',
     'title_new_topics'     => 'Temas nuevos',
     'title_rss'            => 'Temas del foro',

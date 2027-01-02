@@ -31,6 +31,7 @@ return [
     'bookmarks'            => 'Lesezeichen',
     'to_bookmarks'         => 'Lesezeichen setzen',
     'from_bookmarks'       => 'Lesezeichen entfernen',
+    'search_topic'         => 'Im Thema suchen',
     'title_new_posts'      => 'Neue Beiträge',
     'title_new_topics'     => 'Neue Themen',
     'title_rss'            => 'Themen im Forum',

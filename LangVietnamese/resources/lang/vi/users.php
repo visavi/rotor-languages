@@ -66,7 +66,12 @@ return [
     'enter'           => 'Đăng nhập',
     'forgot_password' => 'Quên mật khẩu?',
 
-    'avatar_generation' => 'Ảnh đại diện được tạo tự động từ ảnh của bạn',
+    'photo_choose'      => 'Chọn ảnh',
+    'avatar_generation' => 'Sau khi chọn ảnh, bạn có thể chọn vùng làm ảnh đại diện',
+    'avatar_crop'       => 'Chọn vùng làm ảnh đại diện, ảnh gốc vẫn được lưu đầy đủ',
+    'avatar_rotate'     => 'Xoay',
+    'avatar_zoom_out'   => 'Thu nhỏ',
+    'avatar_zoom_in'    => 'Phóng to',
 
     'user_not_active'     => 'Chú ý, tài khoản cần được xác nhận đăng ký!',
     'user_banned'         => 'Chú ý, người dùng này đã bị cấm!',
@@ -117,6 +122,9 @@ return [
     'notify_reply_hint'   => 'Tin nhắn riêng khi có người trả lời bình luận của bạn',
     'notify_mention'      => 'Thông báo khi được nhắc đến',
     'notify_mention_hint' => 'Tin nhắn riêng khi bạn được nhắc đến trong nội dung',
+    'content'             => 'Nội dung',
+    'adult_show'          => 'Tôi đã đủ 18 tuổi, hiển thị nội dung 18+',
+    'adult_show_hint'     => 'Các mục đánh dấu 18+ mở ra mà không hỏi tuổi',
 
     'last_registered'  => 'Danh sách đăng ký gần đây',
     'registered'       => 'Đã đăng ký',

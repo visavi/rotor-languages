@@ -31,6 +31,7 @@ return [
     'bookmarks'            => 'Бетбелгілер',
     'to_bookmarks'         => 'Бетбелгіге',
     'from_bookmarks'       => 'Бетбелгіден',
+    'search_topic'         => 'Тақырыптан табу',
     'title_new_posts'      => 'Жаңа хабарламалар',
     'title_new_topics'     => 'Жаңа тақырыптар',
     'title_rss'            => 'Форум тақырыптары',

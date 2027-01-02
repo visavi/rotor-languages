@@ -31,6 +31,7 @@ return [
     'bookmarks'            => 'Segnalibri',
     'to_bookmarks'         => 'Aggiungi ai segnalibri',
     'from_bookmarks'       => 'Rimuovi dai segnalibri',
+    'search_topic'         => 'Cerca nella discussione',
     'title_new_posts'      => 'Nuovi messaggi',
     'title_new_topics'     => 'Nuove discussioni',
     'title_rss'            => 'Discussioni del forum',

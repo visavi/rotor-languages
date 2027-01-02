@@ -31,6 +31,7 @@ return [
     'bookmarks'            => '收藏',
     'to_bookmarks'         => '加入收藏',
     'from_bookmarks'       => '取消收藏',
+    'search_topic'         => '在主题中查找',
     'title_new_posts'      => '最新帖子',
     'title_new_topics'     => '最新主题',
     'title_rss'            => '论坛主题',

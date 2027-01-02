@@ -31,6 +31,7 @@ return [
     'bookmarks'            => 'Xatchoʻplar',
     'to_bookmarks'         => 'Xatchoʻplarga',
     'from_bookmarks'       => 'Xatchoʻplardan',
+    'search_topic'         => 'Mavzudan topish',
     'title_new_posts'      => 'Yangi xabarlar',
     'title_new_topics'     => 'Yangi mavzular',
     'title_rss'            => 'Forum mavzulari',

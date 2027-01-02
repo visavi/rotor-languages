@@ -31,6 +31,7 @@ return [
     'bookmarks'            => 'الإشارات المرجعية',
     'to_bookmarks'         => 'إضافة إلى الإشارات المرجعية',
     'from_bookmarks'       => 'إزالة من الإشارات المرجعية',
+    'search_topic'         => 'البحث في الموضوع',
     'title_new_posts'      => 'مشاركات جديدة',
     'title_new_topics'     => 'مواضيع جديدة',
     'title_rss'            => 'مواضيع المنتدى',

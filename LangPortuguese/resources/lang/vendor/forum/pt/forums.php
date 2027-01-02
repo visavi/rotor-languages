@@ -31,6 +31,7 @@ return [
     'bookmarks'            => 'Favoritos',
     'to_bookmarks'         => 'Adicionar aos favoritos',
     'from_bookmarks'       => 'Remover dos favoritos',
+    'search_topic'         => 'Pesquisar no tópico',
     'title_new_posts'      => 'Novas mensagens',
     'title_new_topics'     => 'Novos tópicos',
     'title_rss'            => 'Tópicos do fórum',

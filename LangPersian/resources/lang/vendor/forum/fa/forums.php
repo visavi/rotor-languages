@@ -31,6 +31,7 @@ return [
     'bookmarks'            => 'نشانک‌ها',
     'to_bookmarks'         => 'افزودن به نشانک‌ها',
     'from_bookmarks'       => 'حذف از نشانک‌ها',
+    'search_topic'         => 'جستجو در موضوع',
     'title_new_posts'      => 'پیام‌های جدید',
     'title_new_topics'     => 'موضوع‌های جدید',
     'title_rss'            => 'موضوع‌های انجمن',

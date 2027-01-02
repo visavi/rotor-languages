@@ -31,6 +31,7 @@ return [
     'bookmarks'            => 'Закладкі',
     'to_bookmarks'         => 'У закладкі',
     'from_bookmarks'       => 'З закладак',
+    'search_topic'         => 'Знайсці ў тэме',
     'title_new_posts'      => 'Новыя паведамленні',
     'title_new_topics'     => 'Новыя тэмы',
     'title_rss'            => 'Тэмы форуму',

@@ -66,7 +66,12 @@ return [
     'enter'           => 'Masuk',
     'forgot_password' => 'Lupa kata sandi?',
 
-    'avatar_generation' => 'Avatar dibuat otomatis dari foto Anda',
+    'photo_choose'      => 'Pilih foto',
+    'avatar_generation' => 'Setelah memilih foto, Anda dapat menandai area untuk avatar',
+    'avatar_crop'       => 'Tandai area untuk avatar, fotonya sendiri akan disimpan utuh',
+    'avatar_rotate'     => 'Putar',
+    'avatar_zoom_out'   => 'Perkecil',
+    'avatar_zoom_in'    => 'Perbesar',
 
     'user_not_active'     => 'Perhatian, pendaftaran akun ini perlu dikonfirmasi!',
     'user_banned'         => 'Perhatian, pengguna ini diblokir!',
@@ -117,6 +122,9 @@ return [
     'notify_reply_hint'   => 'Pesan pribadi saat seseorang membalas komentar Anda',
     'notify_mention'      => 'Beri tahu tentang sebutan',
     'notify_mention_hint' => 'Pesan pribadi saat Anda disebut dalam teks',
+    'content'             => 'Konten',
+    'adult_show'          => 'Saya berusia 18 tahun atau lebih, tampilkan konten 18+',
+    'adult_show_hint'     => 'Entri bertanda 18+ dibuka tanpa pertanyaan usia',
 
     'last_registered'  => 'Daftar pendaftar terbaru',
     'registered'       => 'Terdaftar',

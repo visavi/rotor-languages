@@ -66,7 +66,12 @@ return [
     'enter'           => 'Giriş yap',
     'forgot_password' => 'Şifrenizi mi unuttunuz?',
 
-    'avatar_generation' => 'Avatar, fotoğrafınızdan otomatik olarak oluşturulur',
+    'photo_choose'      => 'Fotoğraf seç',
+    'avatar_generation' => 'Fotoğrafı seçtikten sonra avatar alanını belirleyebilirsiniz',
+    'avatar_crop'       => 'Avatar alanını belirleyin, fotoğrafın kendisi bütün olarak kaydedilir',
+    'avatar_rotate'     => 'Döndür',
+    'avatar_zoom_out'   => 'Uzaklaştır',
+    'avatar_zoom_in'    => 'Yakınlaştır',
 
     'user_not_active'     => 'Dikkat, bu hesabın kaydı onay bekliyor!',
     'user_banned'         => 'Dikkat, bu kullanıcı yasaklı!',
@@ -117,6 +122,9 @@ return [
     'notify_reply_hint'   => 'Biri yorumunuzu yanıtladığında özel mesaj',
     'notify_mention'      => 'Benden bahsedildiğinde bildir',
     'notify_mention_hint' => 'Bir metinde sizden bahsedildiğinde özel mesaj',
+    'content'             => 'İçerik',
+    'adult_show'          => '18 yaşındayım veya daha büyüğüm, 18+ içeriği göster',
+    'adult_show_hint'     => '18+ işaretli kayıtlar yaş sorulmadan açılır',
 
     'last_registered'  => 'Son kaydolan kullanıcılar',
     'registered'       => 'Kayıt tarihi',

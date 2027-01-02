@@ -31,6 +31,7 @@ return [
     'bookmarks'            => 'Zakładki',
     'to_bookmarks'         => 'Dodaj do zakładek',
     'from_bookmarks'       => 'Usuń z zakładek',
+    'search_topic'         => 'Szukaj w temacie',
     'title_new_posts'      => 'Nowe wiadomości',
     'title_new_topics'     => 'Nowe tematy',
     'title_rss'            => 'Tematy na forum',

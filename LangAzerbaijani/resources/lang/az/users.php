@@ -66,7 +66,12 @@ return [
     'enter'           => 'Daxil ol',
     'forgot_password' => 'Şifrəni unutmusunuz?',
 
-    'avatar_generation' => 'Avatar fotonuzdan avtomatik yaradılır',
+    'photo_choose'      => 'Foto seç',
+    'avatar_generation' => 'Foto seçdikdən sonra avatar üçün sahəni işarələmək olar',
+    'avatar_crop'       => 'Avatar üçün sahəni işarələyin, fotonun özü bütöv saxlanılacaq',
+    'avatar_rotate'     => 'Döndər',
+    'avatar_zoom_out'   => 'Uzaqlaşdır',
+    'avatar_zoom_in'    => 'Yaxınlaşdır',
 
     'user_not_active'     => 'Diqqət, hesab qeydiyyatın təsdiqini tələb edir!',
     'user_banned'         => 'Diqqət, bu istifadəçi bloklanıb!',
@@ -117,6 +122,9 @@ return [
     'notify_reply_hint'   => 'Kimsə şərhinizə cavab verdikdə şəxsi mesaj',
     'notify_mention'      => 'Adım çəkildikdə bildir',
     'notify_mention_hint' => 'Mətndə adınız çəkildikdə şəxsi mesaj',
+    'content'             => 'Məzmun',
+    'adult_show'          => '18 yaşım tamam olub, 18+ məzmunu göstər',
+    'adult_show_hint'     => '18+ işarəli yazılar yaş soruşulmadan açılır',
 
     'last_registered'  => 'Son qeydiyyatdan keçənlərin siyahısı',
     'registered'       => 'Qeydiyyatdan keçib',

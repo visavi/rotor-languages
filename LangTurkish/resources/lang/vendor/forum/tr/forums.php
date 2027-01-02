@@ -31,6 +31,7 @@ return [
     'bookmarks'            => 'Yer imleri',
     'to_bookmarks'         => 'Yer imlerine ekle',
     'from_bookmarks'       => 'Yer imlerinden çıkar',
+    'search_topic'         => 'Konuda ara',
     'title_new_posts'      => 'Yeni mesajlar',
     'title_new_topics'     => 'Yeni konular',
     'title_rss'            => 'Forum konuları',

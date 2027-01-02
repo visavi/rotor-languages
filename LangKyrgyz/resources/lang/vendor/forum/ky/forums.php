@@ -31,6 +31,7 @@ return [
     'bookmarks'            => 'Кыстармалар',
     'to_bookmarks'         => 'Кыстармаларга кошуу',
     'from_bookmarks'       => 'Кыстармалардан алуу',
+    'search_topic'         => 'Темадан табуу',
     'title_new_posts'      => 'Жаңы билдирүүлөр',
     'title_new_topics'     => 'Жаңы темалар',
     'title_rss'            => 'Форумдун темалары',

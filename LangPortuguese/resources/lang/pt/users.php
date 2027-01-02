@@ -66,7 +66,12 @@ return [
     'enter'           => 'Entrar',
     'forgot_password' => 'Esqueceu a senha?',
 
-    'avatar_generation' => 'O avatar é gerado automaticamente a partir da sua foto',
+    'photo_choose'      => 'Escolher foto',
+    'avatar_generation' => 'Depois de escolher a foto, você pode marcar a área do avatar',
+    'avatar_crop'       => 'Marque a área do avatar, a foto será salva por inteiro',
+    'avatar_rotate'     => 'Girar',
+    'avatar_zoom_out'   => 'Diminuir zoom',
+    'avatar_zoom_in'    => 'Aumentar zoom',
 
     'user_not_active'     => 'Atenção, o cadastro desta conta precisa ser confirmado!',
     'user_banned'         => 'Atenção, este usuário está banido!',
@@ -117,6 +122,9 @@ return [
     'notify_reply_hint'   => 'Mensagem privada quando alguém responder ao seu comentário',
     'notify_mention'      => 'Notificar sobre menções',
     'notify_mention_hint' => 'Mensagem privada quando você for mencionado em um texto',
+    'content'             => 'Conteúdo',
+    'adult_show'          => 'Tenho 18 anos ou mais, mostrar conteúdo 18+',
+    'adult_show_hint'     => 'As publicações marcadas como 18+ abrem sem perguntar a idade',
 
     'last_registered'  => 'Últimos usuários cadastrados',
     'registered'       => 'Cadastrado',
